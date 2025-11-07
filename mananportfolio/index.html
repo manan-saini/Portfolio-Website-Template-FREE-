@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv= "X-UA-Compatible" content = "IE-edge">
+    <meta name="viewport" content = "width=device-width, initial-scale=1.0">
+    <title>[ENTER TITLE</title> <!--ENTER TAB TITLE-->
+    <link rel="stylesheet" href = "styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/407e798b67.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<!--Home Page-->
+
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src=" "class="logo"><!--ENTER LOGO ON TOP LEFT OF NAVIGATION BAR-->
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Workshop/Research</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+                <i class="fa-solid fa-xmark" onclick = "closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick = "openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>[YEAR OF STUDY]</p> <br>[ADD PROGRAM] <br>[ADD PROGRAM]</p> <!--ADD PROGRAM-->
+            <h1>Hi, I'm <span>[FIRST NAME]</span> [LAST NAME]</h1> <!--ADD NAME-->
+        </div>
+        <div class="resume-container">
+            <a href=" " target="_blank" class="download-button">View Resume</a><!--ADD RESUME-->
+        </div>
+        
+    </div>
+</div>
+
+<!--ABOUT-->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src=" "> <!--PICTURE IN ABOUT ME SECTION-->
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1> 
+                <p>[ADD ABOUT ME BODY]<!--ADD A DESCRIPTION-->
+                </p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links"onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills"> <!--skills-->
+                    <ul>
+                        <li><span>[SKILL CATAGORY 1]</span><br>[SKILLS]</li> <!--skill 1-->
+                        <li><span>[SKILL CATAGORY 2]</span><br>[SKILLS]</li> <!--skill 2-->
+                        <li><span>[SKILL CATAGORY 3]</span><br>[SKILLS]</li> <!--skill 3-->
+                        <li><span>[SKILL CATAGORY 4]</span><br>[SKILLS]</li> <!--skill 4-->
+
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience"> <!--Experience-->
+                    <ul>
+                        <li><span>Clubs</span><br>[ADD CLUBS]</li> <!--ADD CLUBS-->
+    
+                        <li><span>Internships</span><br>  
+                            <a href=" " target="_blank" class="learn-more-btn">Learn more</a>
+                        </li>                                                           <!--ADD EXPERIENCE + PDF-->
+
+                    </ul>
+                </div>
+
+                <style>
+                    .learn-more-btn {
+                        display: inline-block;
+                        margin-left: 50px;            /* pushes button to the right */
+                        padding: 4px 10px;           /* button size */
+                        background-color: #bbd5e7;    /* blue background */
+                        color: black;                 /* black text */
+                        text-decoration: none;        /* remove underline */
+                        border-radius: 4px;           /* rounded corners */
+                        transition: background-color 0.3s ease;
+                    }
+
+                    .learn-more-btn:hover {
+                        background-color: #ED820E;    /* darker blue when hovered */
+                    }
+                </style>
+
+                <div class="tab-contents" id = education> <!--Education-->
+                    <ul>
+                        <li><span>[START-END]</span><br>[ENTER SCHOOL]<br>[ENTER MAJOR AND DEGREE]</li> <!--education 1-->
+                        <li><span>[START TO END]</span><br>[ENTER SCHOOL]</li> <!--education 2-->
+                    </ul>
+
+                </div>
+            </div>
+
+        
+        
+        </div>
+    </div>
+</div>
+
+<!--Research/Worshops-->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">Workshops & Research</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-laptop"></i></i> 
+                <h2>[ENTER EVENT]</h2> <!--EVENT 1-->
+                <p>[ADD DESCRIPTION] </p><!--ADD DESCRIPTION-->
+                <a href=" " target="_blank" class="button">Learn more</a> <!--ADD PDF-->
+            </div>
+        </div>
+    </div>
+
+
+</div>
+
+<!--Projects-->
+<div id="portfolio">
+    <div class="container">
+        <h1 class = "sub-title">Projects</h1>
+        <div class="work-list">
+            <div class="work"> <!--project 1-->
+                <img src="pics/sleep.png">
+                <div class="layer">
+                    <h3>[TITLE OF PROJECT]</h3> <!--title of project-->
+                    <p><br>[DESCRIPTION]<br><br>[DESCRIPTION]</p> <!--ADD DESCRIPTION-->
+                    <a href=" "><i class="fa-solid fa-arrow-up-right-from-square"></i></a> <!--ADD A PDF-->
+                </div>
+            </div>
+        </div>
+        <a href ="#" class = "btn">Back to Home</a>
+    </div>
+</div>
+
+<!--CONTACT-->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>[ADD EMAIL]</p> <!--email-->
+                <p><i class="fa-solid fa-phone"></i>[ADD PHONE NUMBER]</p> <!--Phone number-->
+                <div class="social-icons">
+                    <a href=" "><i class="fa-brands fa-linkedin"></i></a> <!--LinkedIn-->
+                    <a href=" "><i class="fa-brands fa-youtube"></i></i></a> <!--GITHUB-->
+                </div>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+    var sidemenu = document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right= "0px";
+
+    }
+
+    function closemenu(){
+        sidemenu.style.right= "-200px";
+        
+    }
+</script>
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwmt5jU0zch7qDkXxqKUy69e7OOLAE_jY3K8E_hpz7Ozhj0UDrtB4r8XmqpKgZGYVJl5A/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message Sent Successfully"
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },500)
+            form.reset()
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+
+</body>
+</html>
